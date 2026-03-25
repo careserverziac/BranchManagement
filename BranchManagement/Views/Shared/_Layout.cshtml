@@ -1,0 +1,199 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - Branch Management</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    @Styles.Render("~/Content/css")
+    <link href="~/Content/BranchManagement.css" rel="stylesheet" />
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    @Scripts.Render("~/bundles/modernizr")
+
+    <style>
+
+        /* ================= BODY ================= */
+        .BranchManagement-body {
+            font-family: 'Inter', sans-serif;
+            background: #F4F7FC;
+        }
+
+        /* ================= NAVBAR ================= */
+        .BranchManagement-navbar {
+            background: #ffffff;
+            border-bottom: 1px solid #e6ecf5;
+            padding: 12px 0;
+            box-shadow: 0 2px 10px rgba(47,95,167,0.05);
+        }
+
+            .BranchManagement-navbar .navbar-nav > li > a {
+                font-weight: 500;
+                transition: .25s ease;
+            }
+
+                .BranchManagement-navbar .navbar-nav > li > a:hover {
+                    color: #2F5FA7 !important;
+                }
+
+        /* DEMO BUTTON */
+        .BranchManagement-demo-btn {
+            background: linear-gradient(135deg,#2F5FA7,#4F7FD8);
+            color: #fff !important;
+            border-radius: 8px;
+            padding: 8px 18px !important;
+            margin-left: 12px;
+            margin-top: 10px;
+            font-weight: 600;
+            transition: .3s;
+        }
+
+            .BranchManagement-demo-btn:hover {
+                transform: translateY(-1px);
+            }
+
+        /* ================= BRAND ================= */
+        .BranchManagement-brand {
+            display: flex;
+            align-items: center;
+            padding: 0;
+        }
+
+        .BranchManagement-logo {
+            height: 60px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        /* ================= PAGE OFFSET ================= */
+        .BranchManagement-main {
+            margin-top: 75px;
+        }
+
+        /* ================= FOOTER ================= */
+        .BranchManagement-footer {
+            padding: 60px 20px;
+            border-top: 1px solid #e6ecf5;
+        }
+
+            .BranchManagement-footer .Footer-logo {
+                font-weight: 700;
+                font-size: 24px;
+                background: linear-gradient(90deg,#2F5FA7,#4F7FD8,#8FB3F4);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+            }
+
+            .BranchManagement-footer .Footer-links a {
+                margin: 0 12px;
+                color: #64748b;
+                text-decoration: none;
+                font-weight: 500;
+                transition: .25s;
+            }
+
+                .BranchManagement-footer .Footer-links a:hover {
+                    color: #2F5FA7;
+                }
+
+            .BranchManagement-footer p {
+                color: #94a3b8;
+            }
+    </style>
+</head>
+
+<body class="BranchManagement-body">
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar BranchManagement-navbar navbar-fixed-top">
+        <div class="container">
+
+            <!-- Logo -->
+            <div class="navbar-header">
+                <button type="button"
+                        class="navbar-toggle"
+                        data-toggle="collapse"
+                        data-target="#BranchNav">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+
+                <a class="navbar-brand BranchManagement-brand"
+                   href="@Url.Action("BranchManagement","Home")">
+
+                    <img src="~/Content/Images/portaz_logo.png"
+                         alt="Portaz Logo"
+                         class="BranchManagement-logo" />
+                </a>
+            </div>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="BranchNav">
+                <ul class="nav navbar-nav navbar-right">
+                    <li>@Html.ActionLink("Home", "BranchManagement", "Home")</li>
+                    <li>@Html.ActionLink("Features", "Features", "Home")</li>
+                    <li>@Html.ActionLink("Solutions", "Solutions", "Home")</li>
+                    <li>@Html.ActionLink("Contact", "Contact", "Home")</li>
+
+                    @*<li>
+            <a href="#" class="BranchManagement-demo-btn">
+                Book Demo
+            </a>
+        </li>*@
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- ================= PAGE CONTENT ================= -->
+    <main class="BranchManagement-main">
+        @RenderBody()
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="BranchManagement-footer">
+        <div class="container text-center">
+
+            <div class="footer-logo-wrapper">
+                <a href="@Url.Action("BranchManagement","Home")">
+                    <img src="~/Content/Images/portaz_logo.png"
+                         class="BranchManagement-logo" />
+                </a>
+            </div>
+
+            <h3 class="Footer-logo">Branch Management Software</h3>
+
+            <p>
+                Control and manage multi-branch transport operations from one centralized platform using Portaz.
+            </p>
+
+            <div class="Footer-links">
+                <a href="@Url.Action("BranchManagement","Home")">Home</a>
+                <a href="@Url.Action("Features","Home")">Features</a>
+                <a href="@Url.Action("Contact","Home")">Contact</a>
+            </div>
+
+            <hr />
+
+            <p>
+                © @DateTime.Now.Year Portaz. All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+    <!-- ================= SCRIPTS ================= -->
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @RenderSection("scripts", required: false)
+
+</body>
+</html>

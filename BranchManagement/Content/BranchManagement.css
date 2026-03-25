@@ -1,0 +1,291 @@
+﻿/* ================= GLOBAL RESET ================= */
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+.BranchManagement,
+.BranchManagement * {
+    box-sizing: border-box;
+}
+
+.BranchManagement {
+    font-family: 'Segoe UI', sans-serif;
+    background: #F4F7FC;
+    color: #1f2937;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+    /* ================= SECTION LAYOUT ================= */
+    .BranchManagement .section {
+        margin: 0;
+        padding: 120px 0;
+        width: 100%;
+        position: relative;
+    }
+
+    .BranchManagement .container {
+        max-width: 1150px;
+        margin: 0 auto;
+        padding: 0 15px;
+    }
+
+    .BranchManagement .text-center {
+        text-align: center;
+    }
+
+    .BranchManagement .trust-line {
+        margin-top: 20px;
+    }
+
+    /* ================= ALTERNATING BACKGROUNDS ================= */
+    .BranchManagement .section:nth-of-type(odd) {
+        background: url('/Content/Images/bg_img.png') center/cover no-repeat;
+    }
+
+        .BranchManagement .section:nth-of-type(odd)::before,
+        .BranchManagement .section:nth-of-type(odd)::after {
+            content: none !important;
+            display: none !important;
+        }
+
+    .BranchManagement .section:nth-of-type(even) {
+        background: #ffffff;
+    }
+
+    /* ================= HERO SECTION ================= */
+    .BranchManagement .hero {
+        padding: 150px 0;
+        background: url('/Content/Images/bg_img1.png') center/cover no-repeat !important;
+    }
+
+    /* ================= HEADINGS ================= */
+    .BranchManagement h1,
+    .BranchManagement h2,
+    .BranchManagement h3,
+    .BranchManagement p {
+        margin-top: 0;
+    }
+
+    .BranchManagement .gradient-heading {
+        font-size: 48px;
+        font-weight: 700;
+        margin-bottom: 20px;
+        text-align: center;
+        background: linear-gradient(90deg,#2F5FA7,#4F7FD8,#8FB3F4);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .BranchManagement .subheadline {
+        font-size: 19px;
+        max-width: 800px;
+        margin: 0 auto 35px;
+        text-align: center;
+        color: #374151;
+    }
+
+    .BranchManagement .section:nth-of-type(odd) h1,
+    .BranchManagement .section:nth-of-type(odd) h2,
+    .BranchManagement .section:nth-of-type(odd) p {
+        text-shadow: 0 2px 6px rgba(0,0,0,.2);
+    }
+
+    /* ================= BUTTONS ================= */
+    .BranchManagement .cta-group {
+        display: flex;
+        justify-content: center;
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    .BranchManagement .btn-primary {
+        background: linear-gradient(135deg,#2F5FA7,#4F7FD8);
+        color: #fff;
+        padding: 14px 28px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: .3s;
+    }
+
+        .BranchManagement .btn-primary:hover {
+            transform: translateY(-2px);
+        }
+
+    .BranchManagement .btn-outline {
+        border: 2px solid #2F5FA7;
+        color: #2F5FA7;
+        padding: 12px 26px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: .3s;
+    }
+
+        .BranchManagement .btn-outline:hover {
+            background: #2F5FA7;
+            color: #fff;
+        }
+
+    /* ================= GRID ================= */
+    .BranchManagement .grid-2 {
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        gap: 28px;
+        margin-top: 50px;
+    }
+
+    /* ================= FEATURE CARDS ================= */
+    .BranchManagement .feature-card {
+        background: #fff;
+        padding: 30px;
+        border-radius: 14px;
+        border: 1px solid rgba(79,127,216,.08);
+        box-shadow: 0 10px 30px rgba(47,95,167,.08);
+        transition: .35s ease;
+    }
+
+        .BranchManagement .feature-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 45px rgba(47,95,167,.15);
+        }
+
+        .BranchManagement .feature-card h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .BranchManagement .feature-card p {
+            color: #555;
+        }
+
+    /* ================= ICON LIST ================= */
+    .BranchManagement .icon-list {
+        list-style: none;
+        max-width: 520px;
+        margin: 40px auto;
+        padding: 0;
+    }
+
+        .BranchManagement .icon-list li {
+            position: relative;
+            padding: 18px 20px 18px 55px;
+            margin: 14px 0;
+            border-radius: 16px;
+            background: linear-gradient(145deg,#fff,#f7f9ff);
+            border: 1px solid rgba(91,124,250,.12);
+            transition: .35s;
+        }
+
+            .BranchManagement .icon-list li:hover {
+                transform: scale(1.02);
+            }
+
+            .BranchManagement .icon-list li::before {
+                content: "✓";
+                position: absolute;
+                left: 16px;
+                top: 50%;
+                transform: translateY(-50%);
+                width: 30px;
+                height: 30px;
+                border-radius: 50%;
+                background: linear-gradient(135deg,#5B7CFA,#7C4DFF);
+                color: #fff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-weight: bold;
+            }
+
+    /* ================= FINAL CTA ================= */
+    .BranchManagement .final-cta {
+        padding: 140px 0;
+        text-align: center;
+    }
+
+        .BranchManagement .final-cta::before,
+        .BranchManagement .final-cta::after {
+            content: none !important;
+        }
+
+        .BranchManagement .final-cta .container {
+            position: relative;
+            z-index: 2;
+        }
+
+
+    /* FEATURE ICON */
+    .BranchManagement .feature-icon {
+        color: #2F5FA7;
+        font-size: 22px;
+        margin-right: 10px;
+    }
+    /* ================= WAVE DIVIDER ================= */
+    .BranchManagement .wave-bottom {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+        line-height: 0;
+    }
+
+        .BranchManagement .wave-bottom svg {
+            position: relative;
+            display: block;
+            width: calc(100% + 1.3px);
+            height: 100px;
+        }
+
+/* ================= RESPONSIVE TABLET ================= */
+@media(max-width:768px) {
+
+    .BranchManagement .gradient-heading {
+        font-size: 30px;
+    }
+
+    .BranchManagement .section {
+        padding: 80px 0;
+    }
+
+    .BranchManagement .grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .BranchManagement .cta-group {
+        flex-direction: column;
+    }
+}
+
+/* ================= RESPONSIVE MOBILE ================= */
+@media(max-width:480px) {
+
+    .BranchManagement .gradient-heading {
+        font-size: 24px;
+    }
+
+    .BranchManagement .section {
+        padding: 60px 0;
+    }
+
+    .BranchManagement .subheadline {
+        font-size: 16px;
+        padding: 0 10px;
+    }
+
+    .BranchManagement .btn-primary,
+    .BranchManagement .btn-outline {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+
+    .BranchManagement .feature-card {
+        padding: 20px;
+    }
+
+    .BranchManagement .icon-list li {
+        padding: 14px 15px 14px 50px;
+        font-size: 14px;
+    }
+}
